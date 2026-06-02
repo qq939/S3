@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+AWS S3上传参考文档
+
+官方文档：
+https://docs.aws.amazon.com/zh_cn/code-library/latest/ug/python_3_s3_code_examples.html
+https://docs.aws.amazon.com/zh_cn/code-library/latest/ug/python_3_s3_code_examples.html#get_started
+
+相关链接：
+https://docs.aws.amazon.com/zh_cn/AmazonS3/latest/userguide/upload-objects.html
+https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3/client/upload_fileobj.html
+"""
