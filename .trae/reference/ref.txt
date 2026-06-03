@@ -10,4 +10,9 @@ https://docs.aws.amazon.com/zh_cn/code-library/latest/ug/python_3_s3_code_exampl
 相关链接：
 https://docs.aws.amazon.com/zh_cn/AmazonS3/latest/userguide/upload-objects.html
 https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3/client/upload_fileobj.html
+
+AWS凭证配置文档（创建Access Key）：
+https://docs.aws.amazon.com/zh_cn/IAM/latest/UserGuide/id_credentials_access-keys.html
+https://docs.aws.amazon.com/zh_cn/IAM/latest/UserGuide/access-key-self-managed.html#Using_CreateAccessKey
+https://docs.aws.amazon.com/en_us/IAM/latest/UserGuide/access-keys-admin-managed.html
 """

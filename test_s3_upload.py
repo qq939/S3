@@ -9,6 +9,10 @@ import time
 import signal
 import sys
 import os
+from dotenv import load_dotenv  # 导入dotenv用于加载.env文件
+
+# 自动加载.env文件中的环境变量
+load_dotenv()
 
 BUCKET_NAME = "jiangjimjim"
 REGION = "us-east-2"

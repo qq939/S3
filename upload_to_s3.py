@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-# 全局配置参数
+# 自动加载.env文件中的环境变量
+from dotenv import load_dotenv
+load_dotenv()
 # 这些参数硬编码在文件最上方，便于修改和维护
 # 具体使用位置请查看下面的upload_file_to_s3函数
 
